@@ -11,4 +11,5 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: npm install --no-save playwright && npx playwright install --with-deps chromium
+      - run: node test/relays.js
       - run: node test/live.js
