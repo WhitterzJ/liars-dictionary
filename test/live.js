@@ -21,7 +21,7 @@ http.createServer((q, s) => { const f = '.' + q.url.split(/[?#]/)[0].replace(/\/
     }
     for (const p of P) await p.context().close();
   };
-  let bad = 0;
+  let bad = 0; const w = await mk(URL_ + 'one/'); console.log('OK   one-phone page:', await w.textContent('h1')); console.log('testing', URL_);
   for (const x of all) await play([x], x).then(() => console.log('OK  ', x), e => { bad++; console.log('FAIL', x, e.message.split('\n')[0]); });
   await play(null, 'all three').then(() => console.log('OK   all three'), e => { bad = 9; console.log('FAIL all three', e.message.split('\n')[0]); });
   process.exit(bad > 1 ? 1 : 0);
