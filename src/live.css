@@ -1,0 +1,7 @@
+.qr{background:#fff;padding:8px;border:2px solid #1b1410;border-radius:4px;max-width:250px;margin:12px auto}.qr svg{display:block;width:100%;height:auto}
+.crowd{display:grid;grid-template-columns:repeat(auto-fill,minmax(88px,1fr));gap:12px 8px;margin:14px 0}.crowd>div{text-align:center;display:flex;flex-direction:column;align-items:center}.crowd .ph{width:62px;margin:18px auto 4px;border-width:2px}.crowd .mini svg{width:62px;height:62px;margin-top:20px;display:block}.crowd small{font-size:15px}.crowd b{max-width:100%;overflow:hidden;text-overflow:ellipsis}.crowd .out>:first-child{opacity:.45}
+.net{background:var(--ink);color:var(--bg);padding:8px 12px;border-radius:4px;margin:10px 0 0}
+.sm .ph{width:44px;margin:14px 0 0;border-width:2px}.lie .sm{text-decoration:none}.def.lie .sm span{text-decoration:none}.def.lie small{text-decoration:none}
+dialog{border:3px solid var(--line);border-radius:4px;background:var(--bg);color:var(--ink);padding:4px 20px 20px;width:min(92vw,400px)}dialog button{width:100%;margin-top:10px}dialog::backdrop{background:#1b1410b0}
+.face .ph{margin-top:44px}#boo span{max-width:540px}
+html{overflow-x:clip}
